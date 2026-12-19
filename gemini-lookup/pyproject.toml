@@ -1,0 +1,18 @@
+[project]
+name = "gemini-lookup"
+version = "0.1.0"
+description = "MCP tool that hands web and file lookups to Gemini"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["google-genai>=1.0,<3", "mcp>=1.2,<3"]
+
+[project.scripts]
+gemini-lookup = "gemini_lookup:main"
+
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["gemini_lookup.py"]

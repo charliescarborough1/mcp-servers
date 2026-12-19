@@ -4,6 +4,12 @@ A read-only MCP server for your Sleeper NFL fantasy leagues. It needs no Sleeper
 
 Requires [uv](https://docs.astral.sh/uv/), Python 3.11 or newer, and macOS or Linux.
 
+Install as a Claude Code plugin (2.1.275 or later):
+
+```
+/plugin install sleeper-front-office --marketplace charliescarborough1/mcp-servers
+```
+
 ## Tools
 
 | Tool | Returns |

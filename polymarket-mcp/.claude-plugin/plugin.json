@@ -1,0 +1,15 @@
+{
+  "name": "polymarket",
+  "description": "Read-only Polymarket market data",
+  "license": "MIT",
+  "mcpServers": {
+    "polymarket": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "${CLAUDE_PLUGIN_ROOT}",
+        "polymarket-mcp"
+      ]
+    }
+  }
+}

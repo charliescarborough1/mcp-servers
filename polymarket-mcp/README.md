@@ -5,6 +5,12 @@ wallet, no signing. There is no order-placement tool in here on purpose:
 this server cannot execute trades, move funds, or authenticate as you in
 any way. It only reads data anyone can already see on polymarket.com.
 
+Install as a Claude Code plugin (2.1.275 or later):
+
+```
+/plugin install polymarket --marketplace charliescarborough1/mcp-servers
+```
+
 ## Tools it exposes
 
 | Tool | Source | What it does |

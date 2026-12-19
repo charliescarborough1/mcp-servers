@@ -1,0 +1,25 @@
+{
+  "name": "sleeper-front-office",
+  "description": "Read-only access to your Sleeper fantasy football leagues",
+  "license": "MIT",
+  "userConfig": {
+    "config_path": {
+      "type": "file",
+      "title": "config.toml",
+      "description": "Your copy of config.example.toml with your Sleeper username and league IDs",
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "sleeper-front-office": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "${CLAUDE_PLUGIN_ROOT}",
+        "sleeper-front-office",
+        "--config",
+        "${user_config.config_path}"
+      ]
+    }
+  }
+}

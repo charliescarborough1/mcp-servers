@@ -1,0 +1,29 @@
+{
+  "name": "small-mcp-servers",
+  "owner": {
+    "name": "MCP servers contributors"
+  },
+  "description": "Small local MCP servers: market data, fantasy football and Gemini helpers",
+  "plugins": [
+    {
+      "name": "polymarket",
+      "source": "./polymarket-mcp",
+      "description": "Read-only Polymarket market data"
+    },
+    {
+      "name": "sleeper-front-office",
+      "source": "./sleeper-front-office",
+      "description": "Read-only access to your Sleeper fantasy football leagues"
+    },
+    {
+      "name": "gemini-bridge",
+      "source": "./gemini-bridge",
+      "description": "Send large files, logs and clipboard text to Gemini"
+    },
+    {
+      "name": "gemini-lookup",
+      "source": "./gemini-lookup",
+      "description": "Grounded web and file lookups through Gemini"
+    }
+  ]
+}
