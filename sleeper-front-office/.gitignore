@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+
+.mcp-token
+.DS_Store
+.env
+.env.*
+node_modules/

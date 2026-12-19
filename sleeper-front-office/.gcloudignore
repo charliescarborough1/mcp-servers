@@ -1,0 +1,10 @@
+.gcloudignore
+.git
+.gitignore
+.mcp-token
+.env
+.env.*
+.venv
+__pycache__
+tests
+.DS_Store

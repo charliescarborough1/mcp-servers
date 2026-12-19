@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+.DS_Store
+.env
+.env.*
+node_modules/
+
+# Personal settings and secrets
+config.toml
+.mcp-token

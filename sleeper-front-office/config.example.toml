@@ -1,0 +1,6 @@
+# Copy this file to config.toml and fill in your own details. Never commit config.toml.
+username = "your-sleeper-username"
+
+[leagues]
+# nickname = "league ID" (the number in the league's URL: sleeper.com/leagues/<ID>)
+home = "000000000000000000"

@@ -1,0 +1,14 @@
+[project]
+name = "sleeper-front-office"
+version = "0.1.0"
+description = "Read-only MCP tools for Sleeper fantasy football leagues"
+requires-python = ">=3.11"
+dependencies = ["httpx>=0.28,<1", "mcp[cli]>=2.3,<3"]
+
+[project.scripts]
+sleeper-front-office = "sleeper_front_office.server:main"
+sleeper-front-office-register = "sleeper_front_office.register:main"
+
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
